@@ -36,8 +36,7 @@ This project involved scraping, cleaning, analysing, and visualising e-commerce 
 - Tableau Public
 
 ## Project Dashboard
-Tableau Public Dashboard: [Insert your dashboard link here]
-
+Tableau Public Dashboard: https://public.tableau.com/views/task3_17968434586930/Dashboard1?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
 ## Dataset Source
 Books to Scrape.
 
